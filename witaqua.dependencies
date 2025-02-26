@@ -1,6 +1,6 @@
 [
  {
-   "repository": "android_hardware_nvidia_soc_tegra",
+   "repository": "hardware_nvidia_soc_tegra",
    "target_path": "hardware/nvidia/soc/tegra"
  }
 ]
